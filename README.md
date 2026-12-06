@@ -363,6 +363,7 @@ The public catalog is broader than the fixed manuscript bibliography. Adding a p
 - [Workshops and implementation tutorials](RESOURCES.md): distinct from peer-reviewed research evidence.
 - [Add or correct a paper](CONTRIBUTING.md): provide the full title, direct DBLP/Scholar record, primary publication link and a justified category.
 - [Report a missing paper](https://github.com/zhengxuJosh/Awesome-RAG-Vision/issues/new?template=paper.yml).
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 
 The homepage and exports are generated from `data/papers.json`. Run `python3 scripts/render_catalog.py` after editing the catalog, and `python3 scripts/render_catalog.py --check` before opening a pull request.
 
